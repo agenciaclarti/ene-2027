@@ -19,7 +19,7 @@ Abra `index.html` em um navegador moderno. Para testar por HTTP, sirva a pasta c
 
 Edite textos, datas, perguntas e respostas diretamente no `index.html`. Os controles do FAQ devem continuar associados aos painéis correspondentes pelo `aria-controls`, e cada painel deve ter um `id` único. O arquivo `js/main.js` gerencia o estado aberto e fechado; sem JavaScript, todas as respostas permanecem visíveis.
 
-O formulário prepara uma mensagem para o WhatsApp comercial configurado na constante `WHATSAPP_COMERCIAL` de `js/main.js`, no formato DDI + DDD + número, apenas com dígitos. As opções dos campos de seleção estão reunidas em `FORM_OPTIONS` no mesmo arquivo. As faixas de faturamento são configuráveis e devem ser validadas pela equipe. O formulário não armazena as respostas na página: a interessada deve confirmar o envio no WhatsApp.
+O formulário prepara uma mensagem para o WhatsApp comercial configurado na constante `WHATSAPP_COMERCIAL` de `js/main.js`, no formato DDI + DDD + número, apenas com dígitos. As opções dos campos de seleção estão reunidas em `FORM_OPTIONS` no mesmo arquivo. O formulário não armazena as respostas na página: a interessada deve confirmar o envio no WhatsApp.
 
 Para substituir uma fotografia, coloque o novo arquivo em `assets/images/`, atualize o `src` no HTML e mantenha `width` e `height` proporcionais às dimensões reais para reservar espaço. Ajuste o texto `alt` conforme a imagem: a fotografia de capa atual é decorativa; a imagem do local deve ter descrição adequada. Mantenha `fetchpriority="high"` na capa e `loading="lazy"` na imagem abaixo da primeira dobra. Antes de trocar imagens ou conteúdos identificados como provisórios, confirme o material oficial.
 
@@ -35,8 +35,8 @@ A publicação pela raiz disponibiliza também os arquivos preservados em `proto
 
 ## Pendências antes da divulgação
 
-- Os CTAs comerciais levam ao formulário em `#aplicacao`. Antes de divulgar, complete na Política de Privacidade o responsável pelo tratamento, o canal de privacidade e a data de publicação, e confirme que as práticas descritas correspondem à operação.
-- A imagem de capa e a imagem arquitetônica são provisórias. Os depoimentos ainda são espaços reservados.
-- Endereço, programação, certificado, alimentação, inscrição e condições comerciais permanecem sujeitos a confirmação, conforme o conteúdo existente.
+- Os CTAs comerciais levam ao formulário em `#aplicacao`. Antes de divulgar, confirme que as práticas descritas na Política de Privacidade correspondem à operação.
+- Os depoimentos ainda são espaços reservados.
+- Endereço, programação, alimentação, inscrição e condições comerciais permanecem sujeitos a confirmação, conforme o conteúdo existente.
 - Os metadados incluem título, descrição e Open Graph básicos. Quando a URL pública e uma imagem de compartilhamento aprovada estiverem definidas, acrescente `canonical`, `og:url` e `og:image` com URLs absolutas; atualize também o cartão de compartilhamento, se necessário. Não há URL definitiva configurada atualmente.
 - A indexação está permitida pela meta `robots`. Confirme essa decisão e revise textos e materiais comerciais antes de divulgar a página.

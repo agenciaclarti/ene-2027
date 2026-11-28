@@ -6,8 +6,7 @@
   // Opções do formulário centralizadas para facilitar a manutenção.
   const FORM_OPTIONS = {
     experiencia: ['Menos de 1 ano', 'De 1 a 3 anos', 'De 3 a 5 anos', 'Mais de 5 anos'],
-    cursos: ['Ainda não, mas desejo começar.', 'Sim, mas quero estruturar melhor.', 'Sim, quero expandir minha empresa de educação.'],
-    faturamento: ['Até R$ 3.000', 'De R$ 3.001 a R$ 5.000', 'De R$ 5.001 a R$ 10.000', 'De R$ 10.001 a R$ 20.000', 'Acima de R$ 20.000', 'Prefiro não informar']
+    cursos: ['Ainda não, mas desejo começar.', 'Sim, mas quero estruturar melhor.', 'Sim, quero expandir minha empresa de educação.']
   };
 
   const form = document.getElementById('application-form');
@@ -22,7 +21,7 @@
       });
     });
 
-    const fields = ['nome', 'email', 'telefone', 'instagram', 'cidade', 'estado', 'experiencia', 'cursos', 'faturamento', 'objetivo', 'consentimento'];
+    const fields = ['nome', 'email', 'telefone', 'instagram', 'cidade', 'estado', 'experiencia', 'cursos', 'objetivo', 'consentimento'];
     const status = document.getElementById('application-status');
     const errors = {
       nome: 'Informe seu nome completo.',
@@ -33,7 +32,6 @@
       estado: 'Informe a sigla do seu estado, por exemplo RJ.',
       experiencia: 'Selecione seu tempo de atuação.',
       cursos: 'Selecione uma opção sobre os cursos.',
-      faturamento: 'Selecione uma faixa ou prefira não informar.',
       objetivo: 'Conte qual é seu maior objetivo como educadora.',
       consentimento: 'Para continuar, autorize o contato e concorde com a política de privacidade.'
     };
@@ -86,7 +84,6 @@
         'Cidade e estado: ' + value('cidade') + ' / ' + value('estado').toUpperCase(),
         'Tempo de atuação: ' + value('experiencia'),
         'Já ministra cursos: ' + value('cursos'),
-        'Faturamento mensal: ' + value('faturamento'),
         'Maior objetivo como educadora: ' + value('objetivo'),
         '', 'Autorizo o tratamento dos meus dados pessoais para análise da minha aplicação e contato comercial. Li e concordo com a Política de Privacidade.'
       ].join('\n');

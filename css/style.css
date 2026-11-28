@@ -1907,6 +1907,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .exclusivity { padding-inline: var(--page-gutter); }
   .location-copy { padding-inline: clamp(60px, 7vw, 120px); }
 }
+@media (min-width: 2000px) {
+  .hero-visual { top: 88px; height: calc(100% - 88px); }
+}
 @media (max-width: 1100px) {
   .hero-content { max-width: min(760px, 75vw); }
   .hero-bottom { flex-wrap: wrap; gap: 24px; }
@@ -1977,8 +1980,21 @@ h1, h2, h3 { overflow-wrap: break-word; }
 @media (max-width: 760px) {
   html { scroll-padding-top: 72px; }
   .site-header { grid-template-columns: minmax(0, 1fr) auto; gap: 12px; }
-  .hero-visual { width: 100%; }
-  .hero::before { background: linear-gradient(180deg, var(--ink) 0%, rgba(12, 12, 12, .95) 46%, rgba(12, 12, 12, .65) 100%); }
+  .hero { min-height: 0; padding: 72px 24px 30px; }
+  .hero::before { content: none; }
+  .hero-visual {
+    position: relative;
+    inset: auto;
+    width: calc(100% + 48px);
+    height: clamp(300px, 95vw, 490px);
+    margin: 0 -24px 28px;
+    opacity: 1;
+    flex: none;
+  }
+  .hero-visual picture { display: block; height: 100%; }
+  .hero-visual img { display: block; object-position: center 15%; }
+  .hero-visual::after { background: linear-gradient(180deg, transparent 65%, var(--ink)); }
+  .hero-content { margin-top: -200px; }
 }
 @media (max-width: 400px) {
   .header-link { font-size: 0; gap: 8px; }
