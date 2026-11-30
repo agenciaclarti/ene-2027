@@ -37,6 +37,6 @@ A publicação pela raiz disponibiliza também os arquivos preservados em `proto
 
 - Os CTAs comerciais levam ao formulário em `#aplicacao`. Antes de divulgar, confirme que as práticas descritas na Política de Privacidade correspondem à operação.
 - Os depoimentos ainda são espaços reservados.
-- Endereço, programação, alimentação, inscrição e condições comerciais permanecem sujeitos a confirmação, conforme o conteúdo existente.
+- Programação, alimentação, inscrição e condições comerciais permanecem sujeitos a confirmação, conforme o conteúdo existente.
 - Os metadados incluem título, descrição e Open Graph básicos. Quando a URL pública e uma imagem de compartilhamento aprovada estiverem definidas, acrescente `canonical`, `og:url` e `og:image` com URLs absolutas; atualize também o cartão de compartilhamento, se necessário. Não há URL definitiva configurada atualmente.
 - A indexação está permitida pela meta `robots`. Confirme essa decisão e revise textos e materiais comerciais antes de divulgar a página.
